@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jin Mo Yang</title>
+<meta name="description" content="Jin Mo Yang is a postdoctoral researcher at Seoul National University working on out-of-distribution detection, video analytics, and physical AI.">
+<meta property="og:title" content="Jin Mo Yang">
+<meta property="og:description" content="Postdoctoral researcher at Seoul National University. Out-of-distribution detection, video analytics, and physical AI.">
+<meta property="og:url" content="https://jinmoyang.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+<header class="profile">
+  <img src="images/profile.jpg" alt="Portrait of Jin Mo Yang" width="413" height="500">
+  <div>
+    <h1>Jin Mo Yang</h1>
+    <p>Postdoctoral researcher<br>Research Institute for Data Science<br>Seoul National University</p>
+    <ul class="links">
+      <li><a href="mailto:yjm3412@snu.ac.kr">yjm3412@snu.ac.kr</a></li>
+      <li><a href="https://scholar.google.com/citations?user=czgRUAkAAAAJ">Google Scholar</a></li>
+      <li><a href="https://github.com/JinMoYang">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/jin-mo-52b0641b1/">LinkedIn</a></li>
+      <!-- <li><a href="cv.pdf">CV</a></li> -->
+    </ul>
+  </div>
+</header>
+
+<main>
+<section>
+  <h2>About</h2>
+  <p>I am a postdoctoral researcher at the Research Institute for Data Science, Seoul National University. I received my Ph.D. in Electrical and Computer Engineering from the same university in 2026, advised by Prof. Saewoong Bahk and Prof. Kyunghan Lee.</p>
+  <p>My goal is to build physical AI that people can rely on in the open world. The world keeps changing after a model is trained, so I study how AI can notice those changes and adapt to them.</p>
+</section>
+
+<section>
+  <h2>Research interests</h2>
+  <ul>
+    <li><strong>Reliable machine learning:</strong> out-of-distribution detection, distribution shift</li>
+    <li><strong>Video analytics:</strong> edge video analytics pipelines, sensor control, video super-resolution</li>
+    <li><strong>Physical AI:</strong> adaptive sensing, multi-agent collaboration</li>
+  </ul>
+</section>
+
+<section>
+  <h2>News</h2>
+  <dl class="news">
+    <dt>Dec 2026</dt><dd><em>One Score for All</em> was accepted to ICLR 2027.</dd>
+    <dt>Oct 2026</dt><dd><em>Tracking the Discriminative Axis</em> was accepted to WACV 2027.</dd>
+    <dt>Oct 2026</dt><dd><em>AgentWorld</em> appeared at COLM 2026.</dd>
+    <dt>Aug 2026</dt><dd>I received my Ph.D. from Seoul National University.</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Selected publications</h2>
+  <p class="note">* Equal contribution</p>
+
+  <article class="paper">
+    <img src="images/one.png" alt="Detection performance of many scores across 30 pretrained models; the curve for ONE stays near the top" loading="lazy">
+    <div>
+      <h3><a href="https://openreview.net/forum?id=TdowtEYAl1">One Score for All: Robust OOD Detection across Pretrained Classifiers</a></h3>
+      <p class="authors"><b>Jin Mo Yang</b>, Wooseok Lee, Hyung-Sin Kim, Saewoong Bahk</p>
+      <p class="venue"><span>ICLR 2027</span></p>
+      <p>The best out-of-distribution score changes with the pretrained model. ONE combines classifier and feature evidence class by class and has the smallest worst-case gap to the best of 25 scores across 30 ImageNet models.</p>
+      <p class="paper-links"><a href="https://openreview.net/forum?id=TdowtEYAl1">OpenReview</a></p>
+    </div>
+  </article>
+
+  <article class="paper">
+    <img src="images/dual-prototypes.png" alt="Feature space with known inputs in blue and unknown inputs in red; two stars mark the prototypes and the paths they followed over time" loading="lazy">
+    <div>
+      <h3><a href="https://arxiv.org/abs/2603.15213">Tracking the Discriminative Axis: Dual Prototypes for Test-Time OOD Detection Under Covariate Shift</a></h3>
+      <p class="authors">Wooseok Lee*, <b>Jin Mo Yang</b>*, Saewoong Bahk, Hyung-Sin Kim</p>
+      <p class="venue"><span>WACV 2027</span></p>
+      <p>Weather, blur, and noise shift known and unknown inputs together. DART follows both with a pair of prototypes at test time, so detection keeps up as conditions change.</p>
+      <p class="paper-links"><a href="https://arxiv.org/abs/2603.15213">arXiv</a></p>
+    </div>
+  </article>
+
+  <article class="paper">
+    <img src="images/agentworld.png" alt="Map of the AgentWorld game environment, with regions such as forest, desert, and a central kingdom" loading="lazy">
+    <div>
+      <h3><a href="https://arxiv.org/abs/2609.31590">AgentWorld: Benchmarking Long-Horizon Collaboration of Multi-agent LLMs</a></h3>
+      <p class="authors">Raphael Shu, Yusen Zhang, Young Min Cho, <b>Jin Mo Yang</b>, Yuan Yuan, Wenliang Zheng, Sharath Chandra Guntuku, Lyle Ungar, Zhou Yu, Rui Zhang</p>
+      <p class="venue"><span>COLM 2026</span></p>
+      <p>A benchmark of 100 human-annotated tasks in which 3 to 20 language-model agents with different roles must communicate, plan, and share resources over more than 50 rounds.</p>
+      <p class="paper-links"><a href="https://arxiv.org/abs/2609.31590">arXiv</a> <a href="https://agentworld.io">Project page</a></p>
+    </div>
+  </article>
+
+</section>
+
+<section>
+  <h2>Other publications</h2>
+  <ul class="list">
+    <li><a href="https://doi.org/10.1109/access.2026.3663636">ALERT Open Dataset and Input-Size-Agnostic Vision Transformer for Driver Activity Recognition Using IR-UWB</a><br>Jeongjun Park, Sunwook Hwang, Hyeonho Noh, <b>Jin Mo Yang</b>, Hyun Jong Yang, Saewoong Bahk. IEEE Access, 2026</li>
+    <li><a href="https://doi.org/10.1109/access.2025.3558251">FrameBoost: Advanced Video Analytics With Inference Trigger Frame Selection via Tracking Error Estimation</a><br><b>Jin Mo Yang</b>, Sunwook Hwang, Jeongjun Park, Saewoong Bahk. IEEE Access, 2025</li>
+    <li><a href="https://doi.org/10.1109/wcnc49053.2021.9417396">PRESS: Predictive Assessment of Resource Usage for C-V2V Mode 4</a><br><b>Jin Mo Yang</b>, Hoyoung Yoon, Sunwook Hwang, Saewoong Bahk. IEEE WCNC, 2021</li>
+    <li><a href="https://doi.org/10.1109/access.2021.3051760">ATOMIC: Adaptive Transmission Power and Message Interval Control for C-V2X Mode 4</a><br>Byungjun Kang, <b>Jin Mo Yang</b>, Jeongyeup Paek, Saewoong Bahk. IEEE Access, 2021</li>
+    <li><a href="https://doi.org/10.1109/tvt.2019.2925849">Performance-Cost Tradeoff of Using Mobile Roadside Units for V2X Communication</a><br>Jeongyoon Heo, Byungjun Kang, <b>Jin Mo Yang</b>, Jeongyeup Paek, Saewoong Bahk. IEEE Transactions on Vehicular Technology, 2019</li>
+    <li><a href="https://doi.org/10.1145/3307334.3328663">RSSI Based Power Control Algorithm for C-V2X Mode 4</a><br><b>Jin Mo Yang</b>, Byungjun Kang, Saewoong Bahk. ACM MobiSys, 2019 (poster)</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <ul class="list">
+    <li><strong>Seoul National University</strong>, Ph.D. in Electrical and Computer Engineering (integrated M.S./Ph.D.), 2018–2026<br>Dissertation: <em>Towards Robust Deep Learning Deployment Under Distribution Shift: Out-of-Distribution Detection and Sensor-Aware Video Analytics</em></li>
+    <li><strong>Hanyang University</strong>, B.S. in Electronic Engineering, 2014–2018</li>
+  </ul>
+</section>
+
+<footer>Last updated December 2026</footer>
+</main>
+</div>
+</body>
+</html>
